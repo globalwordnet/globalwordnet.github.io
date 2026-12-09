@@ -11,6 +11,7 @@ languages in the world.
 
 ## GWA Conferences
 
+* 14th Global Wordnet Conference ([GWC2027](https://cltl.github.io/GWC2027/)) to be held at the Vrije Universiteit Amsterdam, The Netherlands, February 1-4, 2027.
 * 13th Global Wordnet Conference ([GWC2025](https://unipv-larl.github.io/GWC2025/)) organized in Pavia, Italy, January 27-31, 2025.
 * 12th Global Wordnet Conference ([GWC2023](https://hitz.eus/gwc2023)) Donostia / San Sebastian, Basque Country January 23-27, 2023
 * 11th Global WordNet Conference 2021 ([GWC2021](https://www.globalwordnet.co.za/)), Pretoria, South Africa, January 18-22, 2021: VIRTUALLY
